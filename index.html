@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antigravity Checkers</title>
+    <meta name="description" content="A premium, modern Checkers game with glassmorphic design and smooth animations.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>Antigravity Checkers</h1>
+            <div id="status-panel" class="glass">
+                <div class="player-info active" id="player-1">
+                    <span class="avatar dark"></span>
+                    <span class="name">Player 1</span>
+                    <span class="score" id="score-1">0</span>
+                </div>
+                <div class="turn-indicator" id="turn-indicator">Your Turn</div>
+                <div class="player-info" id="player-2">
+                    <span class="avatar light"></span>
+                    <span class="name">Player 2</span>
+                    <span class="score" id="score-2">0</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div id="game-container" class="glass">
+                <div id="board"></div>
+            </div>
+        </main>
+
+        <footer>
+            <button id="reset-btn" class="glass-btn">Restart Game</button>
+        </footer>
+    </div>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
